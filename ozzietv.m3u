@@ -1,0 +1,41 @@
+#EXTM3U
+#EXTINF:-1 group-title="Greek",ANT1
+http://edge02.cdn.omxx.net/live/gr/gr/unit/ant1_hd/index.m3u8
+#EXTINF:-1 group-title="Turkish",BeInSports 1
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8
+#EXTINF:-1 group-title="Turkish",BeInSports 2
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8
+#EXTINF:-1 tvg-id="Sonymovies.us@HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/11/Sony_Movies_2019.svg/revision/latest?cb=20190815211939.png" group-title="Movies",Sony Movies Channel
+https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8
+#EXTINF:-1 group-title="Documentary",Investigation Discovery Europe
+http://edge02.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
+#EXTINF:-1 group-title="Documentary",TLC
+http://edge02.cdn.omxx.net/live/en/us/unit/tlc/index.m3u8
+#EXTINF:-1 tvg-id="OxygenTrueCrime.us@East" group-title="Documentary",Oxygen True Crime
+http://edge02.cdn.omxx.net/live/en/us/unit/oxygen/index.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkretro.us@SD" tvg-logo="https://cartooncartoons.thatsoretro.com/logo" group-title="Kids",Cartoon Network Retro
+https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="NBATV.ph@HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/17/NBA_TV_Philippines_2024.svg/revision/latest?cb=20250414080744.png" group-title="Sports",NBA TV
+http://23.237.104.106:8080/USA_NBA/index.m3u8
+#EXTINF:-1 tvg-id="Espn.us@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/34/ESPN.svg/revision/latest?cb=20201130040927.png" group-title="Sports",ESPN
+http://23.237.104.27:8080/USA_ESPN1/index.m3u8
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/27/Discovery_Channel_2019_symbol.svg/revision/latest?cb=20210804150956.png" group-title="Educational",Discovery Channel
+http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8
+#EXTINF:-1 tvg-chno="71" tvg-id="FX.HD.us2" tvg-name="FX" tvg-logo="http://dtil.tmsimg.com/assets/s58574_ll_h15_aa.png?w=360&amp;h=270" group-title="TV",FX
+http://23.237.104.27:8080/USA_FX/index.m3u8
+#EXTINF:-1 tvg-chno="73" tvg-id="FXX.HD.us2" tvg-name="FXX" tvg-logo="http://dtil.tmsimg.com/assets/s66379_ll_h9_aa.png?w=360&amp;h=270" group-title="TV",FXX
+http://23.237.104.27:8080/USA_FXX/index.m3u8
+#EXTINF:-1 tvg-chno="39" tvg-id="Comedy.Central.HD.us2" tvg-name="Comedy Central" tvg-logo="https://dtil.tmsimg.com/assets/s62420_ll_h15_ab.png?w=360&h=270" group-title="TV",Comedy Central
+http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8
+#EXTINF:-1 tvg-chno="79" tvg-id="Hallmark.Channel.HD.us2" tvg-name="Hallmark Channel" tvg-logo="http://dtil.tmsimg.com/assets/s66268_ll_h15_ab.png?w=360&amp;h=270" group-title="TV",Hallmark Channel
+http://23.237.104.27:8080/USA_HALLMARK/index.m3u8
+#EXTINF:-1 tvg-chno="91" tvg-id="LMN.HD.us2" tvg-name="Lifetime Movie Network" tvg-logo="http://dtil.tmsimg.com/assets/s55887_ll_h15_ag.png?w=360&amp;h=270" group-title="TV",Lifetime Movie Network
+http://23.237.104.27:8080/USA_LMN/index.m3u8
+#EXTINF:-1 tvg-chno="113" tvg-id="NFL.Network.HD.us2" tvg-name="NFL Network" tvg-logo="http://dtil.tmsimg.com/assets/s45399_ll_h15_aa.png?w=360&amp;h=270" group-title="TV",NFL Network
+http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
+#EXTINF:-1 tvg-chno="116" tvg-id="Nickelodeon.HD.us2" tvg-name="Nickelodeon" tvg-logo="http://dtil.tmsimg.com/assets/s59432_ll_h15_ac.png?w=360&amp;h=270" group-title="TV",Nickelodeon
+http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
+#EXTINF:-1 tvg-chno="137" tvg-id="Starz.HD.us2" tvg-name="Starz" tvg-logo="http://dtil.tmsimg.com/assets/s34941_ll_h15_ac.png?w=360&amp;h=270" group-title="TV",Starz
+http://23.237.104.27:8080/USA_STARZ/index.m3u8
+#EXTINF:-1 tvg-chno="146" tvg-id="Tennis.Channel.HD.us2" tvg-name="Tennis Channel" tvg-logo="http://dtil.tmsimg.com/assets/s60316_ll_h15_ab.png?w=360&amp;h=270" group-title="TV",Tennis Channel
+http://23.237.104.106:8080/USA_TENNIS/index.m3u8
