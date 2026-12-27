@@ -245,11 +245,11 @@ http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
 https://mojhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="MTurkTV.tr@SD" group-title="Turkish - General",MTürk TV (720p)
 https://edge.taksimbilisim.com/muglaturk/bant1/playlist.m3u8
-#EXTINF:-1 tvg-id="NOW.tr@SD" group-title="Turkish - General",NOW (720p)
-https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8
-#EXTINF:-1 tvg-id="NOW.tr@SD" group-title="Turkish - General",NOW (720p)
-https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
 #EXTINF:-1 tvg-id="NOW.tr@SD" group-title="Turkish - General",NOW TV (Source #1)
+https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8
+#EXTINF:-1 tvg-id="NOW.tr@SD" group-title="Turkish - General",NOW TV (Source #2)
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
+#EXTINF:-1 tvg-id="NOW.tr@SD" group-title="Turkish - General",NOW TV (Source #3)
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
 #EXTINF:-1 tvg-id="NTV.tr@SD" group-title="Turkish - News",NTV (1080p)
 https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
@@ -417,7 +417,7 @@ http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
 http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
 #EXTINF:-1 group-title="English - Movies",IFC
 http://23.237.104.106:8080/USA_IFC/index.m3u8
-#EXTINF:-1 group-title="Turkish - General",NOW TV (Source #2)
+#EXTINF:-1 group-title="Turkish - General",NOW TV (Source #4)
 http://edge02.cdn.omxx.net/live/tr/tr/unit/now_tv/playlist.m3u8
 #EXTINF:-1 group-title="Turkish - General",Koza
 http://edge02.cdn.omxx.net/live/tr/tr/unit/koza/playlist.m3u8
